@@ -1,0 +1,8 @@
+{
+  "name": "Jayden AI",
+  "description": "A multimodal AI interface featuring Chat, Vision analysis, Real-time Voice (Live API), and Text-to-Speech generation using Google Gemini models.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
